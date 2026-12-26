@@ -1,0 +1,9 @@
+{
+  "name": "Smart Safety Management System",
+  "short_name": "Smart Safety",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fa",
+  "theme_color": "#102b46",
+  "icons": []
+}
